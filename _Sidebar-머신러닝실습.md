@@ -13,6 +13,6 @@
             🤖 토글~
         </summary>
         <ul>
-            <li><a href="https://lucas.codesquad.kr/main/">토글 tmp</a></li>
+            <li>추가예정</li>
         </ul>
     </details>
