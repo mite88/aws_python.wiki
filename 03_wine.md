@@ -81,3 +81,5 @@ Class 1 : 전반적으로 평균값
 Class 2
 - color_intensity ↑
 - flavanoids, hue ↓
+
+<img width="1309" height="805" alt="image" src="https://github.com/user-attachments/assets/f2badfe9-2e0c-4cef-8b0b-9602d1ba81d8" />
