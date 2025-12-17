@@ -1,8 +1,8 @@
 ## 🍷 Wine 데이터셋
-데이터셋: scikit-learn load_wine
-문제 유형: 다중 클래스 분류 (3 classes)
-입력 feature 수: 13
-용도: Flask 예측 페이지 입력 테스트용 정상 예시값
+- 데이터셋: scikit-learn load_wine
+- 문제 유형: 다중 클래스 분류 (3 classes)
+- 입력 feature 수: 13
+- 용도: Flask 예측 페이지 입력 테스트용 정상 예시값
 
 ### Feature 목록
 No | Feature
